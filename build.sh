@@ -9,7 +9,7 @@ KEYSTORE=${KEYSTORE:-$HOME/.android/freeformunlock.jks}
 if [ ! -f "$KEYSTORE" ]; then
     mkdir -p "$(dirname "$KEYSTORE")"
     keytool -genkeypair -keystore "$KEYSTORE" -storepass android -keypass android -alias key \
-        -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Pixel AOD" >/dev/null 2>&1
+        -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Patreon Quiet" >/dev/null 2>&1
 fi
 OUT=build
 rm -rf "$OUT"; mkdir -p "$OUT/stubs" "$OUT/classes" "$OUT/dex"
