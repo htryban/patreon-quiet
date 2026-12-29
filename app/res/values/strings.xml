@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Patreon Quiet</string>
+    <string name="description">Hides Patreon\'s media player card until something is actually played, so old episodes no longer show up after a reboot or when another app connects to Patreon.</string>
+</resources>
